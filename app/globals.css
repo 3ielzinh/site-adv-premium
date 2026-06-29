@@ -1,0 +1,213 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-cormorant: 'Cormorant Garamond', Georgia, serif;
+    --font-inter: 'Inter', system-ui, sans-serif;
+
+    --color-vinho: #5B1020;
+    --color-dourado: #C8A25A;
+    --color-offwhite: #F7F4EF;
+    --color-grafite: #222222;
+
+    --bg-primary: #F7F4EF;
+    --bg-secondary: #FFFFFF;
+    --text-primary: #222222;
+    --text-secondary: #4a4a4a;
+    --text-muted: #777777;
+    --border-color: rgba(200, 162, 90, 0.2);
+  }
+
+  .dark {
+    --bg-primary: #111111;
+    --bg-secondary: #1a1a1a;
+    --text-primary: #F7F4EF;
+    --text-secondary: #c8c4bc;
+    --text-muted: #888888;
+    --border-color: rgba(200, 162, 90, 0.15);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    font-family: var(--font-inter);
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  ::selection {
+    background-color: rgba(91, 16, 32, 0.2);
+    color: var(--color-vinho);
+  }
+
+  .dark ::selection {
+    background-color: rgba(200, 162, 90, 0.25);
+    color: var(--color-dourado);
+  }
+
+  /* Scrollbar elegante */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--bg-primary);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-vinho);
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--color-dourado);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-cormorant);
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    color: var(--text-primary);
+  }
+
+  p {
+    line-height: 1.7;
+    color: var(--text-secondary);
+  }
+
+  a {
+    transition: color 0.2s ease;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+@layer components {
+  .container-site {
+    @apply max-w-[1200px] mx-auto px-6 lg:px-8;
+  }
+
+  .section-padding {
+    padding-block: clamp(4rem, 8vw, 8rem);
+  }
+
+  .section-padding-sm {
+    padding-block: clamp(2.5rem, 5vw, 5rem);
+  }
+
+  /* Botão primário — vinho */
+  .btn-primary {
+    @apply inline-flex items-center gap-2 px-8 py-3.5 
+           bg-vinho text-offwhite font-body font-medium text-sm tracking-wider uppercase
+           border border-vinho
+           transition-all duration-300 ease-elegant
+           hover:bg-transparent hover:text-vinho
+           focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-vinho focus-visible:ring-offset-2;
+    letter-spacing: 0.12em;
+  }
+
+  .dark .btn-primary {
+    @apply hover:text-offwhite hover:border-offwhite;
+  }
+
+  /* Botão secundário — outline dourado */
+  .btn-secondary {
+    @apply inline-flex items-center gap-2 px-8 py-3.5
+           bg-transparent text-dourado font-body font-medium text-sm tracking-wider uppercase
+           border border-dourado
+           transition-all duration-300 ease-elegant
+           hover:bg-dourado hover:text-grafite
+           focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dourado focus-visible:ring-offset-2;
+    letter-spacing: 0.12em;
+  }
+
+  /* Linha decorativa dourada */
+  .gold-line {
+    @apply block h-px w-16 bg-dourado;
+  }
+
+  .gold-line-sm {
+    @apply block h-px w-8 bg-dourado;
+  }
+
+  /* Label de seção */
+  .section-label {
+    @apply font-body text-xs tracking-[0.2em] uppercase text-dourado font-medium;
+  }
+
+  /* Heading de seção */
+  .section-heading {
+    @apply font-heading text-display-md text-grafite dark:text-offwhite;
+  }
+
+  /* Card padrão */
+  .card-base {
+    @apply bg-white dark:bg-grafite-light border border-[var(--border-color)]
+           transition-all duration-300;
+  }
+
+  /* Foco acessível */
+  .focus-ring {
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-vinho focus-visible:ring-offset-2;
+  }
+
+  /* Texto muted */
+  .text-muted {
+    color: var(--text-muted);
+  }
+
+  /* Overlay escuro para hero */
+  .hero-overlay {
+    @apply absolute inset-0 bg-gradient-to-r from-grafite/80 via-grafite/50 to-transparent;
+  }
+
+  /* Separador elegante */
+  .elegant-divider {
+    @apply flex items-center gap-4 my-8;
+  }
+
+  .elegant-divider::before,
+  .elegant-divider::after {
+    content: '';
+    @apply flex-1 h-px bg-[var(--border-color)];
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .writing-mode-vertical {
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+  }
+
+  /* Animações de entrada */
+  .animate-delay-100 { animation-delay: 100ms; }
+  .animate-delay-200 { animation-delay: 200ms; }
+  .animate-delay-300 { animation-delay: 300ms; }
+  .animate-delay-400 { animation-delay: 400ms; }
+  .animate-delay-500 { animation-delay: 500ms; }
+
+  .opacity-0-init { opacity: 0; }
+}
