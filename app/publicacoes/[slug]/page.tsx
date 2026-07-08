@@ -127,10 +127,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description: artigo.excerpt,
       type: 'article',
       publishedTime: artigo.date,
-      authors: ['Dra. Thaís Silva Travelho'],
+      authors: ['Dra. Advogada Responsável'],
       tags: artigo.tags,
     },
-    alternates: { canonical: `https://www.thaistravelho.adv.br/publicacoes/${params.slug}` },
+    alternates: { canonical: `https://www.exemplo-advocacia.com.br/publicacoes/${params.slug}` },
   }
 }
 
@@ -146,16 +146,16 @@ export default function ArtigoPage({ params }: Props) {
     datePublished: artigo.date,
     author: {
       '@type': 'Person',
-      name: 'Dra. Thaís Silva Travelho',
-      url: 'https://www.thaistravelho.adv.br/a-advogada',
+      name: 'Dra. Advogada Responsável',
+      url: 'https://www.exemplo-advocacia.com.br/a-advogada',
     },
     publisher: {
       '@type': 'Organization',
-      name: 'Thaís Silva Travelho Advocacia Criminal',
-      url: 'https://www.thaistravelho.adv.br',
+      name: 'Advogada Responsável Advocacia Criminal',
+      url: 'https://www.exemplo-advocacia.com.br',
     },
     keywords: artigo.tags.join(', '),
-    url: `https://www.thaistravelho.adv.br/publicacoes/${params.slug}`,
+    url: `https://www.exemplo-advocacia.com.br/publicacoes/${params.slug}`,
   }
 
   // Renderização simples do conteúdo markdown (sem mdx-remote para evitar complexidade de build)
@@ -186,7 +186,7 @@ export default function ArtigoPage({ params }: Props) {
             </Reveal>
             <Reveal delay={0.2}>
               <div className="flex flex-wrap items-center gap-5 mt-5">
-                <span className="font-body text-sm text-white/60">Dra. Thaís Silva Travelho</span>
+                <span className="font-body text-sm text-white/60">Dra. Advogada Responsável</span>
                 <time dateTime={artigo.date} className="flex items-center gap-1.5 font-body text-xs text-white/40">
                   <Calendar size={11} aria-hidden="true" />
                   {formatDate(artigo.date)}
@@ -288,10 +288,10 @@ export default function ArtigoPage({ params }: Props) {
                     Autora
                   </p>
                   <p className="font-heading text-lg font-semibold text-grafite dark:text-offwhite mb-1">
-                    Dra. Thaís Silva Travelho
+                    Dra. Advogada Responsável
                   </p>
                   <p className="font-body text-xs text-grafite/50 dark:text-offwhite/40 mb-4">
-                    Advogada Criminalista · OAB/SP 247.890
+                    Advogada Criminalista · OAB/UF 000.000
                   </p>
                   <Link
                     href="/a-advogada"
@@ -308,7 +308,7 @@ export default function ArtigoPage({ params }: Props) {
                     Dúvidas jurídicas?
                   </p>
                   <p className="font-body text-xs text-white/70 leading-relaxed mb-5">
-                    Agende uma consulta com a Dra. Thaís Travelho.
+                    Agende uma consulta com a Dra. Advogada Responsável.
                   </p>
                   <Link href="/contato" className="btn-secondary w-full justify-center text-xs">
                     Entrar em contato
@@ -322,3 +322,4 @@ export default function ArtigoPage({ params }: Props) {
     </>
   )
 }
+

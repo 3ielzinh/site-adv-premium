@@ -10,8 +10,8 @@ import {
 export const metadata: Metadata = {
   title: 'Áreas de Atuação',
   description:
-    'Conheça as áreas de atuação da Dra. Thaís Silva Travelho: defesa criminal, habeas corpus, lavagem de capitais, execução penal, investigação defensiva e mais.',
-  alternates: { canonical: 'https://www.thaistravelho.adv.br/atuacao' },
+    'Conheça as áreas de atuação da Dra. Advogada Responsável: defesa criminal, habeas corpus, lavagem de capitais, execução penal, investigação defensiva e mais.',
+  alternates: { canonical: 'https://www.exemplo-advocacia.com.br/atuacao' },
 }
 
 const areas = [
@@ -89,7 +89,7 @@ export default function AtuacaoPage() {
             </Reveal>
             <Reveal delay={0.2}>
               <p className="font-body text-base text-white/60 mt-4 leading-relaxed max-w-xl">
-                Com mais de 20 anos de experiência, a Dra. Thaís Travelho atua em diferentes
+                Com mais de 20 anos de experiência, a Dra. Advogada Responsável atua em diferentes
                 vertentes do Direito Penal, com rigor técnico e comprometimento com cada caso.
               </p>
             </Reveal>
@@ -148,7 +148,7 @@ export default function AtuacaoPage() {
           </Reveal>
           <Reveal delay={0.2}>
             <Link href="/contato" className="btn-secondary">
-              Falar com a Dra. Thaís
+              Falar com a Dra. Advogada
             </Link>
           </Reveal>
         </div>
@@ -156,3 +156,4 @@ export default function AtuacaoPage() {
     </>
   )
 }
+

@@ -6,8 +6,8 @@ import { GraduationCap, BookOpen, Mic2, Award } from 'lucide-react'
 export const metadata: Metadata = {
   title: 'Trajetória Acadêmica',
   description:
-    'Formação acadêmica, especializações, congressos e participações institucionais da Dra. Thaís Silva Travelho.',
-  alternates: { canonical: 'https://www.thaistravelho.adv.br/trajetoria-academica' },
+    'Formação acadêmica, especializações, congressos e participações institucionais da Dra. Advogada Responsável.',
+  alternates: { canonical: 'https://www.exemplo-advocacia.com.br/trajetoria-academica' },
 }
 
 const formacao = [
@@ -226,3 +226,4 @@ export default function TrajetoriaAcademicaPage() {
     </>
   )
 }
+

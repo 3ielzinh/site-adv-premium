@@ -1,5 +1,5 @@
 {
-  "name": "thais-travelho-advocacia",
+  "name": "site-adv-premium",
   "version": "1.0.0",
   "private": true,
   "scripts": {
@@ -50,3 +50,4 @@
     "typescript": "^5.5.3"
   }
 }
+

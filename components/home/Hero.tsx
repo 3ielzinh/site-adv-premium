@@ -38,7 +38,7 @@ export default function Hero() {
             className="flex items-center gap-4 mb-8"
           >
             <span className="gold-line-sm" aria-hidden="true" />
-            <span className="section-label text-dourado">OAB/SP 247.890</span>
+            <span className="section-label text-dourado">OAB/UF 000.000</span>
           </motion.div>
 
           {/* Headline */}
@@ -49,9 +49,9 @@ export default function Hero() {
             className="font-heading text-display-xl text-white font-light leading-[1.08] mb-6"
           >
             Dra.{' '}
-            <span className="font-semibold italic">Thaís Silva</span>
+            <span className="font-semibold italic">Advogada</span>
             <br />
-            <span className="font-semibold">Travelho</span>
+            <span className="font-semibold">Sobrenome</span>
           </motion.h1>
 
           {/* Subtitle */}
@@ -74,7 +74,7 @@ export default function Hero() {
           >
             {[
               '+20 anos de atuação',
-              'Ex-Presidente — Comissão OAB/SP',
+              'Ex-Presidente — Comissão OAB/UF',
               'Direito Penal e Criminal',
             ].map((item) => (
               <div key={item} className="flex items-center gap-2">
@@ -123,3 +123,4 @@ export default function Hero() {
     </section>
   )
 }
+

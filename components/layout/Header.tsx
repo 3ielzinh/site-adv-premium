@@ -61,7 +61,7 @@ export default function Header() {
           {/* Logo / Identidade */}
           <Link
             href="/"
-            aria-label="Dra. Thaís Silva Travelho — Página inicial"
+            aria-label="Dra. Advogada Responsável — Página inicial"
             className="flex flex-col focus-ring"
           >
             <span
@@ -72,7 +72,7 @@ export default function Header() {
                   : 'text-offwhite'
               )}
             >
-              Thaís Silva Travelho
+              Advogada Responsável
             </span>
             <span
               className={cn(
@@ -203,3 +203,4 @@ export default function Header() {
     </header>
   )
 }
+

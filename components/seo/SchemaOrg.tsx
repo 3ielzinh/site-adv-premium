@@ -4,37 +4,37 @@ export default function SchemaOrg() {
     '@graph': [
       {
         '@type': 'LegalService',
-        '@id': 'https://www.thaistravelho.adv.br/#legalservice',
-        name: 'Thaís Silva Travelho Advocacia Criminal',
+        '@id': 'https://www.exemplo-advocacia.com.br/#legalservice',
+        name: 'Advogada Responsável Advocacia Criminal',
         description:
           'Escritório de advocacia criminal com atuação em Direito Penal, Habeas Corpus, Execução Penal, Lavagem de Capitais e Investigação Defensiva.',
-        url: 'https://www.thaistravelho.adv.br',
+        url: 'https://www.exemplo-advocacia.com.br',
         telephone: '+5511999999999',
-        email: 'contato@thaistravelho.adv.br',
+        email: 'contato@exemplo-advocacia.com.br',
         address: {
           '@type': 'PostalAddress',
-          addressLocality: 'São Paulo',
+          addressLocality: 'sua região',
           addressRegion: 'SP',
           addressCountry: 'BR',
         },
         areaServed: {
           '@type': 'City',
-          name: 'São Paulo',
+          name: 'sua região',
         },
         priceRange: 'Sob consulta',
       },
       {
         '@type': 'Person',
-        '@id': 'https://www.thaistravelho.adv.br/#person',
-        name: 'Thaís Silva Travelho',
+        '@id': 'https://www.exemplo-advocacia.com.br/#person',
+        name: 'Advogada Responsável',
         jobTitle: 'Advogada Criminalista',
         description:
-          'Advogada criminalista com mais de 20 anos de atuação. Ex-Presidente da Comissão de Política Criminal e Penitenciária da 36ª Subseção OAB/SP.',
-        url: 'https://www.thaistravelho.adv.br/a-advogada',
-        worksFor: { '@id': 'https://www.thaistravelho.adv.br/#legalservice' },
+          'Advogada criminalista com mais de 20 anos de atuação. Ex-Presidente da Comissão de Política Criminal e Penitenciária da 36ª Subseção OAB/UF.',
+        url: 'https://www.exemplo-advocacia.com.br/a-advogada',
+        worksFor: { '@id': 'https://www.exemplo-advocacia.com.br/#legalservice' },
         alumniOf: {
           '@type': 'Organization',
-          name: 'OAB/SP',
+          name: 'OAB/UF',
         },
         knowsAbout: [
           'Direito Criminal',
@@ -48,11 +48,11 @@ export default function SchemaOrg() {
       },
       {
         '@type': 'WebSite',
-        '@id': 'https://www.thaistravelho.adv.br/#website',
-        url: 'https://www.thaistravelho.adv.br',
-        name: 'Dra. Thaís Silva Travelho — Advocacia Criminal',
+        '@id': 'https://www.exemplo-advocacia.com.br/#website',
+        url: 'https://www.exemplo-advocacia.com.br',
+        name: 'Dra. Advogada Responsável — Advocacia Criminal',
         inLanguage: 'pt-BR',
-        publisher: { '@id': 'https://www.thaistravelho.adv.br/#legalservice' },
+        publisher: { '@id': 'https://www.exemplo-advocacia.com.br/#legalservice' },
       },
     ],
   }
@@ -64,3 +64,4 @@ export default function SchemaOrg() {
     />
   )
 }
+

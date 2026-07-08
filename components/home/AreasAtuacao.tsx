@@ -88,8 +88,8 @@ export default function AreasAtuacao() {
           </Reveal>
           <Reveal delay={0.2}>
             <p className="font-body text-base text-grafite/70 dark:text-offwhite/60 leading-relaxed">
-              Com sólida experiência em diferentes vertentes do Direito Criminal, a Dra. Thaís
-              Travelho oferece defesa técnica fundamentada na lei, com atenção às particularidades
+              Com sólida experiência em diferentes vertentes do Direito Criminal, a Dra. Advogada
+              Sobrenome oferece defesa técnica fundamentada na lei, com atenção às particularidades
               de cada caso.
             </p>
           </Reveal>
@@ -136,3 +136,4 @@ export default function AreasAtuacao() {
     </section>
   )
 }
+

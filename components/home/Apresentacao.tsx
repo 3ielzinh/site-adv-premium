@@ -21,7 +21,7 @@ export default function Apresentacao() {
               <div className="relative aspect-[4/5] bg-grafite/10 dark:bg-grafite overflow-hidden">
                 <Image
                   src="https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=800&q=80"
-                  alt="Foto institucional — Dra. Thaís Silva Travelho"
+                  alt="Foto institucional — Dra. Advogada Responsável"
                   fill
                   className="object-cover object-center"
                   sizes="(max-width: 768px) 100vw, 50vw"
@@ -56,7 +56,7 @@ export default function Apresentacao() {
 
             <Reveal delay={0.2}>
               <p className="font-body text-base text-grafite/70 dark:text-offwhite/60 leading-relaxed mb-4">
-                A Dra. Thaís Silva Travelho dedica mais de duas décadas ao Direito Penal, com atuação
+                A Dra. Advogada Responsável dedica mais de duas décadas ao Direito Penal, com atuação
                 em casos de alta complexidade e comprometimento com a garantia dos direitos fundamentais
                 de seus clientes.
               </p>
@@ -64,7 +64,7 @@ export default function Apresentacao() {
             <Reveal delay={0.25}>
               <p className="font-body text-base text-grafite/70 dark:text-offwhite/60 leading-relaxed mb-8">
                 Ex-Presidente da Comissão de Política Criminal e Penitenciária da 36ª Subseção da
-                OAB/SP e integrante da Comissão de Direitos e Prerrogativas, alia experiência prática
+                OAB/UF e integrante da Comissão de Direitos e Prerrogativas, alia experiência prática
                 a atuação institucional relevante.
               </p>
             </Reveal>
@@ -73,8 +73,8 @@ export default function Apresentacao() {
             <Reveal delay={0.3}>
               <ul className="space-y-3 mb-10" role="list" aria-label="Atuações institucionais">
                 {[
-                  'Ex-Presidente — Comissão de Política Criminal e Penitenciária, 36ª Subseção OAB/SP',
-                  'Integrante da Comissão de Direitos e Prerrogativas — OAB/SP',
+                  'Ex-Presidente — Comissão de Política Criminal e Penitenciária, 36ª Subseção OAB/UF',
+                  'Integrante da Comissão de Direitos e Prerrogativas — OAB/UF',
                   'Mais de 20 anos de atuação em Direito Criminal',
                 ].map((item) => (
                   <li key={item} className="flex items-start gap-3">
@@ -96,3 +96,4 @@ export default function Apresentacao() {
     </section>
   )
 }
+

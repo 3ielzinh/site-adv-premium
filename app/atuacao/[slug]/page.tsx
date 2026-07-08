@@ -284,7 +284,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: area.title,
     description: area.description,
-    alternates: { canonical: `https://www.thaistravelho.adv.br/atuacao/${params.slug}` },
+    alternates: { canonical: `https://www.exemplo-advocacia.com.br/atuacao/${params.slug}` },
   }
 }
 
@@ -480,3 +480,4 @@ function FaqItem({ question, answer }: { question: string; answer: string }) {
     </div>
   )
 }
+

@@ -8,13 +8,13 @@ export default function NotFound() {
           404
         </p>
         <h1 className="font-heading text-display-sm text-grafite dark:text-offwhite -mt-8 mb-4">
-          Página não encontrada
+          P�gina n�o encontrada
         </h1>
         <p className="font-body text-sm text-grafite/60 dark:text-offwhite/50 leading-relaxed mb-10">
-          A página que você procura não existe ou foi movida.
+          A p�gina que voc� procura n�o existe ou foi movida.
         </p>
         <Link href="/" className="btn-primary">
-          Voltar ao início
+          Voltar ao in�cio
         </Link>
       </div>
     </div>

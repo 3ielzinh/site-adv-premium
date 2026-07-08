@@ -24,46 +24,46 @@ const cormorant = Cormorant_Garamond({
 })
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://www.thaistravelho.adv.br'),
+  metadataBase: new URL('https://www.exemplo-advocacia.com.br'),
   title: {
-    default: 'Dra. Thaís Silva Travelho — Advogada Criminalista | OAB/SP 247.890',
-    template: '%s | Dra. Thaís Silva Travelho',
+    default: 'Dra. Advogada Responsável — Advogada Criminalista | OAB/UF 000.000',
+    template: '%s | Dra. Advogada Responsável',
   },
   description:
-    'Dra. Thaís Silva Travelho, advogada criminalista com mais de 20 anos de atuação em Direito Penal. Ex-Presidente da Comissão de Política Criminal da 36ª Subseção OAB/SP. Atendimento em São Paulo.',
+    'Dra. Advogada Responsável, advogada criminalista com mais de 20 anos de atuação em Direito Penal. Ex-Presidente da Comissão de Política Criminal da 36ª Subseção OAB/UF. Atendimento em sua região.',
   keywords: [
     'advogada criminalista',
     'direito penal',
     'direito criminal',
     'habeas corpus',
     'defesa criminal',
-    'OAB SP',
-    'Thaís Travelho',
-    'advogada São Paulo',
+    'OAB UF',
+    'Advogada Responsável',
+    'advogada sua região',
   ],
-  authors: [{ name: 'Dra. Thaís Silva Travelho' }],
-  creator: 'Thaís Silva Travelho Advocacia',
+  authors: [{ name: 'Dra. Advogada Responsável' }],
+  creator: 'Advogada Responsável Advocacia',
   openGraph: {
     type: 'website',
     locale: 'pt_BR',
-    url: 'https://www.thaistravelho.adv.br',
-    siteName: 'Thaís Silva Travelho — Advocacia Criminal',
-    title: 'Dra. Thaís Silva Travelho — Advogada Criminalista',
+    url: 'https://www.exemplo-advocacia.com.br',
+    siteName: 'Advogada Responsável — Advocacia Criminal',
+    title: 'Dra. Advogada Responsável — Advogada Criminalista',
     description:
-      'Mais de 20 anos de atuação em Direito Criminal. Ex-Presidente da Comissão de Política Criminal da 36ª Subseção OAB/SP.',
+      'Mais de 20 anos de atuação em Direito Criminal. Ex-Presidente da Comissão de Política Criminal da 36ª Subseção OAB/UF.',
     images: [
       {
         url: '/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'Dra. Thaís Silva Travelho — Advogada Criminalista',
+        alt: 'Dra. Advogada Responsável — Advogada Criminalista',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Dra. Thaís Silva Travelho — Advogada Criminalista',
-    description: 'Mais de 20 anos de atuação em Direito Criminal. OAB/SP 247.890.',
+    title: 'Dra. Advogada Responsável — Advogada Criminalista',
+    description: 'Mais de 20 anos de atuação em Direito Criminal. OAB/UF 000.000.',
     images: ['/og-image.jpg'],
   },
   robots: {
@@ -78,7 +78,7 @@ export const metadata: Metadata = {
     },
   },
   alternates: {
-    canonical: 'https://www.thaistravelho.adv.br',
+    canonical: 'https://www.exemplo-advocacia.com.br',
   },
 }
 
@@ -110,10 +110,11 @@ export default function RootLayout({
             {children}
           </main>
           <Footer />
-          <WhatsAppButton phone="5511999999999" message="Olá, Dra. Thaís! Gostaria de agendar uma consulta." />
+          <WhatsAppButton phone="5511999999999" message="Olá, Dra. Advogada! Gostaria de agendar uma consulta." />
           <ScrollToTop />
         </ThemeProvider>
       </body>
     </html>
   )
 }
+

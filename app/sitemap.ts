@@ -1,6 +1,6 @@
-import type { MetadataRoute } from 'next'
+﻿import type { MetadataRoute } from 'next'
 
-const BASE_URL = 'https://www.thaistravelho.adv.br'
+const BASE_URL = 'https://www.exemplo-advocacia.com.br'
 
 const atuacaoSlugs = [
   'organizacao-criminosa',
@@ -47,3 +47,4 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: new Date(),
   }))
 }
+

@@ -8,8 +8,8 @@ import { formatDate } from '@/lib/utils'
 export const metadata: Metadata = {
   title: 'Publicações',
   description:
-    'Artigos jurídicos sobre Direito Criminal, Processo Penal e garantias fundamentais, de autoria da Dra. Thaís Silva Travelho.',
-  alternates: { canonical: 'https://www.thaistravelho.adv.br/publicacoes' },
+    'Artigos jurídicos sobre Direito Criminal, Processo Penal e garantias fundamentais, de autoria da Dra. Advogada Responsável.',
+  alternates: { canonical: 'https://www.exemplo-advocacia.com.br/publicacoes' },
 }
 
 // Artigos de exemplo — em produção serão buscados via MDX/CMS
@@ -179,7 +179,7 @@ export default function PublicacoesPage() {
                     Entre em contato para agendar uma consulta.
                   </p>
                   <Link href="/contato" className="btn-secondary w-full justify-center text-xs">
-                    Falar com a Dra. Thaís
+                    Falar com a Dra. Advogada
                   </Link>
                 </div>
               </Reveal>
@@ -190,3 +190,4 @@ export default function PublicacoesPage() {
     </>
   )
 }
+

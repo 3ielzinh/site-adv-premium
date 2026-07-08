@@ -1,4 +1,4 @@
-# Thaís Silva Travelho — Site Institucional Premium
+# Advogada Responsável — Site Institucional Premium
 
 Website institucional de alta performance para escritório de advocacia criminal, desenvolvido com Next.js 14, TypeScript e TailwindCSS.
 
@@ -6,7 +6,7 @@ Website institucional de alta performance para escritório de advocacia criminal
 
 ## Visão Geral
 
-Site institucional premium para a **Dra. Thaís Silva Travelho** (OAB/SP 247.890), advogada criminalista com mais de 20 anos de atuação. O projeto foi desenvolvido com foco em:
+Site institucional premium para a **Dra. Advogada Responsável** (OAB/UF 000.000), advogada criminalista com mais de 20 anos de atuação. O projeto foi desenvolvido com foco em:
 
 - **Autoridade e credibilidade institucional**
 - **SEO técnico avançado** com Schema.org
@@ -194,7 +194,7 @@ Em `components/home/Apresentacao.tsx` e `app/a-advogada/page.tsx`, substitua a U
 src="https://images.unsplash.com/..."
 
 // Depois (foto real)
-src="/images/dra-thais-travelho.jpg"
+src="/images/dra-advogada.jpg"
 ```
 
 Coloque a imagem em `public/images/`.
@@ -242,4 +242,5 @@ A credibilidade é construída pela trajetória e pelo conteúdo apresentado.
 
 ## Licença
 
-Projeto proprietário. Todos os direitos reservados à **Thaís Silva Travelho Advocacia Criminal**.
+Projeto proprietário. Todos os direitos reservados à **Advogada Responsável Advocacia Criminal**.
+

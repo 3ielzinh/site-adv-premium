@@ -8,9 +8,9 @@ import { Award, BookOpen, Users } from 'lucide-react'
 export const metadata: Metadata = {
   title: 'A Advogada',
   description:
-    'Conheça a trajetória da Dra. Thaís Silva Travelho — mais de 20 anos de atuação em Direito Criminal, ex-presidente de Comissão da OAB/SP e sólida experiência institucional.',
+    'Conheça a trajetória da Dra. Advogada Responsável — mais de 20 anos de atuação em Direito Criminal, ex-presidente de Comissão da OAB/UF e sólida experiência institucional.',
   alternates: {
-    canonical: 'https://www.thaistravelho.adv.br/a-advogada',
+    canonical: 'https://www.exemplo-advocacia.com.br/a-advogada',
   },
 }
 
@@ -19,7 +19,7 @@ const timeline = [
     period: '2000 — Início da Carreira',
     title: 'Início na advocacia criminal',
     description:
-      'Formação em Direito e início da trajetória dedicada ao Direito Penal, com atuação em defesa criminal em São Paulo.',
+      'Formação em Direito e início da trajetória dedicada ao Direito Penal, com atuação em defesa criminal em sua região.',
   },
   {
     period: 'Atuação Contínua',
@@ -28,16 +28,16 @@ const timeline = [
       'Construção de sólida experiência em crimes complexos, incluindo lavagem de capitais, crimes contra a administração pública e defesas no Tribunal do Júri.',
   },
   {
-    period: 'OAB/SP — 36ª Subseção',
+    period: 'OAB/UF — 36ª Subseção',
     title: 'Presidência da Comissão de Política Criminal',
     description:
-      'Ex-Presidente da Comissão de Política Criminal e Penitenciária da 36ª Subseção da OAB/SP, com atuação relevante na defesa dos direitos das pessoas presas e na formulação de políticas públicas.',
+      'Ex-Presidente da Comissão de Política Criminal e Penitenciária da 36ª Subseção da OAB/UF, com atuação relevante na defesa dos direitos das pessoas presas e na formulação de políticas públicas.',
   },
   {
     period: 'Atuação Institucional',
     title: 'Comissão de Direitos e Prerrogativas',
     description:
-      'Integrante da Comissão de Direitos e Prerrogativas da OAB/SP, contribuindo para a defesa das prerrogativas dos advogados e dos direitos fundamentais.',
+      'Integrante da Comissão de Direitos e Prerrogativas da OAB/UF, contribuindo para a defesa das prerrogativas dos advogados e dos direitos fundamentais.',
   },
   {
     period: 'Hoje',
@@ -52,18 +52,18 @@ const atuacaoInstitucional = [
     icon: Award,
     title: 'Ex-Presidente',
     subtitle: 'Comissão de Política Criminal e Penitenciária',
-    detail: '36ª Subseção da OAB/SP',
+    detail: '36ª Subseção da OAB/UF',
   },
   {
     icon: Users,
     title: 'Integrante',
     subtitle: 'Comissão de Direitos e Prerrogativas',
-    detail: 'OAB/SP',
+    detail: 'OAB/UF',
   },
   {
     icon: BookOpen,
     title: 'Registro Profissional',
-    subtitle: 'OAB/SP 247.890',
+    subtitle: 'OAB/UF 000.000',
     detail: 'Advogada regularmente inscrita',
   },
 ]
@@ -82,14 +82,14 @@ export default function AAdvogadaPage() {
             <Reveal delay={0.1}>
               <h1 className="font-heading text-display-lg text-white font-light leading-tight">
                 Dra.{' '}
-                <span className="font-semibold italic">Thaís Silva</span>
+                <span className="font-semibold italic">Advogada</span>
                 <br />
-                <span className="font-semibold">Travelho</span>
+                <span className="font-semibold">Sobrenome</span>
               </h1>
             </Reveal>
             <Reveal delay={0.2}>
               <p className="font-body text-base text-white/60 mt-4 leading-relaxed">
-                Advogada criminalista · OAB/SP 247.890
+                Advogada criminalista · OAB/UF 000.000
               </p>
             </Reveal>
           </div>
@@ -107,7 +107,7 @@ export default function AAdvogadaPage() {
                 <div className="relative aspect-[3/4] bg-offwhite dark:bg-grafite overflow-hidden">
                   <Image
                     src="https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=800&q=80"
-                    alt="Dra. Thaís Silva Travelho — Advogada Criminalista"
+                    alt="Dra. Advogada Responsável — Advogada Criminalista"
                     fill
                     className="object-cover object-top"
                     sizes="(max-width: 768px) 100vw, 45vw"
@@ -132,9 +132,9 @@ export default function AAdvogadaPage() {
                 <div className="gold-line mb-8" aria-hidden="true" />
               </Reveal>
               {[
-                'A Dra. Thaís Silva Travelho é advogada criminalista com mais de 20 anos de experiência na área do Direito Penal. Ao longo de sua carreira, construiu uma sólida trajetória na defesa criminal, atuando em casos de alta complexidade com rigor técnico e compromisso com a garantia dos direitos fundamentais.',
-                'Sua atuação institucional junto à OAB/SP evidencia o engajamento da Dra. Thaís com o desenvolvimento da advocacia e com a proteção dos direitos das pessoas. Como Ex-Presidente da Comissão de Política Criminal e Penitenciária da 36ª Subseção da OAB/SP, contribuiu ativamente para discussões sobre política penitenciária e direitos dos encarcerados.',
-                'Integrante da Comissão de Direitos e Prerrogativas da OAB/SP, a Dra. Thaís Silva Travelho alia a experiência prática da advocacia criminal à participação ativa nas instâncias representativas da profissão, sempre em defesa dos direitos dos advogados e dos jurisdicionados.',
+                'A Dra. Advogada Responsável é advogada criminalista com mais de 20 anos de experiência na área do Direito Penal. Ao longo de sua carreira, construiu uma sólida trajetória na defesa criminal, atuando em casos de alta complexidade com rigor técnico e compromisso com a garantia dos direitos fundamentais.',
+                'Sua atuação institucional junto à OAB/UF evidencia o engajamento da Dra. Advogada com o desenvolvimento da advocacia e com a proteção dos direitos das pessoas. Como Ex-Presidente da Comissão de Política Criminal e Penitenciária da 36ª Subseção da OAB/UF, contribuiu ativamente para discussões sobre política penitenciária e direitos dos encarcerados.',
+                'Integrante da Comissão de Direitos e Prerrogativas da OAB/UF, a Dra. Advogada Responsável alia a experiência prática da advocacia criminal à participação ativa nas instâncias representativas da profissão, sempre em defesa dos direitos dos advogados e dos jurisdicionados.',
               ].map((text, i) => (
                 <Reveal key={i} delay={0.2 + i * 0.08}>
                   <p className="font-body text-base text-grafite/70 dark:text-offwhite/60 leading-relaxed mb-4">
@@ -162,7 +162,7 @@ export default function AAdvogadaPage() {
             </Reveal>
             <Reveal delay={0.1}>
               <h2 id="institucional-heading" className="section-heading">
-                Participação na OAB/SP
+                Participação na OAB/UF
               </h2>
             </Reveal>
           </div>
@@ -236,3 +236,4 @@ export default function AAdvogadaPage() {
     </>
   )
 }
+

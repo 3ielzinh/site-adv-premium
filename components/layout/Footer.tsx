@@ -30,7 +30,7 @@ export default function Footer() {
             </p>
           </div>
           <Link href="/contato" className="btn-secondary shrink-0">
-            Falar com a Dra. Thaís
+            Falar com a Dra. Advogada
           </Link>
         </div>
       </div>
@@ -42,7 +42,7 @@ export default function Footer() {
           <div className="lg:col-span-1">
             <Link href="/" aria-label="Início" className="block mb-4">
               <span className="font-heading text-xl font-semibold text-white">
-                Thaís Silva Travelho
+                Advogada Responsável
               </span>
               <span className="block font-body text-[10px] tracking-[0.25em] uppercase text-dourado mt-0.5">
                 Advocacia Criminal
@@ -50,7 +50,7 @@ export default function Footer() {
             </Link>
             <p className="font-body text-sm text-offwhite/60 leading-relaxed mb-6">
               Atuação técnica e comprometida em Direito Criminal. 
-              OAB/SP 247.890.
+              OAB/UF 000.000.
             </p>
             <div className="flex gap-3">
               <a
@@ -133,16 +133,16 @@ export default function Footer() {
                 <span>(11) 99999-9999</span>
               </a>
               <a
-                href="mailto:contato@thaistravelho.adv.br"
+                href="mailto:contato@exemplo-advocacia.com.br"
                 className="flex items-start gap-3 font-body text-sm text-offwhite/60 hover:text-dourado transition-colors group focus-ring"
               >
                 <Mail size={14} className="mt-0.5 shrink-0 group-hover:text-dourado" />
-                <span>contato@thaistravelho.adv.br</span>
+                <span>contato@exemplo-advocacia.com.br</span>
               </a>
               <div className="flex items-start gap-3">
                 <MapPin size={14} className="mt-0.5 shrink-0 text-offwhite/40" />
                 <span className="font-body text-sm text-offwhite/60">
-                  São Paulo, SP
+                  sua região, SP
                 </span>
               </div>
             </address>
@@ -157,13 +157,14 @@ export default function Footer() {
       <div className="border-t border-offwhite/10">
         <div className="container-site py-5 flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="font-body text-xs text-offwhite/40 text-center sm:text-left">
-            © {currentYear} Thaís Silva Travelho Advocacia Criminal. Todos os direitos reservados.
+            © {currentYear} Advogada Responsável Advocacia Criminal. Todos os direitos reservados.
           </p>
           <p className="font-body text-xs text-offwhite/30 text-center sm:text-right">
-            OAB/SP 247.890 · Este site não constitui propaganda vedada pela OAB.
+            OAB/UF 000.000 · Este site não constitui propaganda vedada pela OAB.
           </p>
         </div>
       </div>
     </footer>
   )
 }
+

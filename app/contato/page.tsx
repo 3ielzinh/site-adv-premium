@@ -6,8 +6,8 @@ import Reveal from '@/components/ui/Reveal'
 export const metadata: Metadata = {
   title: 'Contato',
   description:
-    'Entre em contato com a Dra. Thaís Silva Travelho para agendamento de consulta jurídica. Atendimento em São Paulo.',
-  alternates: { canonical: 'https://www.thaistravelho.adv.br/contato' },
+    'Entre em contato com a Dra. Advogada Responsável para agendamento de consulta jurídica. Atendimento em sua região.',
+  alternates: { canonical: 'https://www.exemplo-advocacia.com.br/contato' },
 }
 
 export default function ContatoPage() {
@@ -43,7 +43,7 @@ export default function ContatoPage() {
         <div className="container-site py-0">
           <div className="aspect-[21/6] bg-grafite/10 dark:bg-grafite flex items-center justify-center">
             <p className="font-body text-sm text-grafite/30 dark:text-offwhite/20 tracking-wider uppercase">
-              Mapa — São Paulo, SP
+              Mapa — sua região, SP
             </p>
           </div>
         </div>
@@ -51,3 +51,4 @@ export default function ContatoPage() {
     </>
   )
 }
+

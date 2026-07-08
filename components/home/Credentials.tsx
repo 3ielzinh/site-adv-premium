@@ -10,8 +10,8 @@ const credentials = [
   },
   {
     icon: Award,
-    value: 'OAB/SP',
-    label: '247.890',
+    value: 'OAB/UF',
+    label: '000.000',
     description: 'Registro ativo',
   },
   {
@@ -24,7 +24,7 @@ const credentials = [
     icon: BookOpen,
     value: 'Membro',
     label: 'Comissão de Direitos',
-    description: 'Direitos e Prerrogativas — OAB/SP',
+    description: 'Direitos e Prerrogativas — OAB/UF',
   },
 ]
 
@@ -65,3 +65,4 @@ export default function Credentials() {
     </section>
   )
 }
+

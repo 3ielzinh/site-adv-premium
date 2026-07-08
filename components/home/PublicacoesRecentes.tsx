@@ -3,29 +3,29 @@ import Reveal from '@/components/ui/Reveal'
 import { Calendar, Clock, ArrowRight } from 'lucide-react'
 import { formatDate } from '@/lib/utils'
 
-// Artigos de exemplo — substituir pelo sistema de MDX real
+// Artigos de exemplo � substituir pelo sistema de MDX real
 const artigos = [
   {
     slug: 'habeas-corpus-instrumento-de-garantia',
     title: 'Habeas Corpus: instrumento essencial de garantia da liberdade',
-    excerpt: 'O habeas corpus é um dos remédios constitucionais mais relevantes do ordenamento jurídico brasileiro, utilizado para proteger a liberdade de locomoção...',
+    excerpt: 'O habeas corpus � um dos rem�dios constitucionais mais relevantes do ordenamento jur�dico brasileiro, utilizado para proteger a liberdade de locomo��o...',
     category: 'Garantias Fundamentais',
     date: '2024-07-10',
     readingTime: '6 min',
   },
   {
     slug: 'investigacao-defensiva-como-funciona',
-    title: 'Investigação Defensiva: como a defesa pode produzir suas próprias provas',
-    excerpt: 'A investigação defensiva é um instrumento que permite ao advogado atuar proativamente na fase pré-processual, reunindo elementos que fundamentarão a defesa...',
+    title: 'Investiga��o Defensiva: como a defesa pode produzir suas pr�prias provas',
+    excerpt: 'A investiga��o defensiva � um instrumento que permite ao advogado atuar proativamente na fase pr�-processual, reunindo elementos que fundamentar�o a defesa...',
     category: 'Direito Processual Penal',
     date: '2024-06-20',
     readingTime: '8 min',
   },
   {
     slug: 'execucao-penal-direitos-do-preso',
-    title: 'Execução Penal: os direitos do condenado e o papel da defesa',
-    excerpt: 'A fase de execução da pena é frequentemente negligenciada, mas é nela que muitos direitos do condenado precisam ser garantidos e acompanhados de perto...',
-    category: 'Execução Penal',
+    title: 'Execu��o Penal: os direitos do condenado e o papel da defesa',
+    excerpt: 'A fase de execu��o da pena � frequentemente negligenciada, mas � nela que muitos direitos do condenado precisam ser garantidos e acompanhados de perto...',
+    category: 'Execu��o Penal',
     date: '2024-05-15',
     readingTime: '7 min',
   },
@@ -42,11 +42,11 @@ export default function PublicacoesRecentes() {
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-14">
           <div>
             <Reveal>
-              <span className="section-label block mb-4">Publicações</span>
+              <span className="section-label block mb-4">Publica��es</span>
             </Reveal>
             <Reveal delay={0.1}>
               <h2 id="publicacoes-heading" className="section-heading">
-                Artigos e conteúdo jurídico
+                Artigos e conte�do jur�dico
               </h2>
             </Reveal>
           </div>
@@ -78,7 +78,7 @@ export default function PublicacoesRecentes() {
 
                 <div className="flex flex-col flex-1">
                   {/* Meta */}
-                  <div className="flex items-center gap-4 mb-3" aria-label="Informações do artigo">
+                  <div className="flex items-center gap-4 mb-3" aria-label="Informa��es do artigo">
                     <time
                       dateTime={artigo.date}
                       className="flex items-center gap-1.5 font-body text-xs text-grafite/40 dark:text-offwhite/40"

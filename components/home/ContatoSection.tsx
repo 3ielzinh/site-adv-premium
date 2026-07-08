@@ -78,13 +78,13 @@ export default function ContatoSection() {
                 {
                   icon: Mail,
                   label: 'E-mail',
-                  value: 'contato@thaistravelho.adv.br',
-                  href: 'mailto:contato@thaistravelho.adv.br',
+                  value: 'contato@exemplo-advocacia.com.br',
+                  href: 'mailto:contato@exemplo-advocacia.com.br',
                 },
                 {
                   icon: MapPin,
                   label: 'Endereço',
-                  value: 'São Paulo, SP',
+                  value: 'sua região, SP',
                   href: undefined,
                 },
               ].map((item, i) => {
@@ -284,3 +284,4 @@ export default function ContatoSection() {
     </section>
   )
 }
+

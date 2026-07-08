@@ -18,7 +18,7 @@ const diferenciais = [
     icon: BookOpen,
     title: 'Experiência Institucional',
     description:
-      'A experiência junto à OAB/SP agrega visão sistêmica do Direito e profundo conhecimento das instâncias jurídicas e dos mecanismos de garantia de direitos.',
+      'A experiência junto à OAB/UF agrega visão sistêmica do Direito e profundo conhecimento das instâncias jurídicas e dos mecanismos de garantia de direitos.',
   },
 ]
 
@@ -74,3 +74,4 @@ export default function Diferenciais() {
     </section>
   )
 }
+

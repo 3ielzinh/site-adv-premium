@@ -57,14 +57,14 @@ export default function Breadcrumb({ items, light = false }: BreadcrumbProps) {
                 '@type': 'ListItem',
                 position: 1,
                 name: 'Início',
-                item: 'https://www.thaistravelho.adv.br',
+                item: 'https://www.exemplo-advocacia.com.br',
               },
               ...items.map((item, i) => ({
                 '@type': 'ListItem',
                 position: i + 2,
                 name: item.label,
                 item: item.href
-                  ? `https://www.thaistravelho.adv.br${item.href}`
+                  ? `https://www.exemplo-advocacia.com.br${item.href}`
                   : undefined,
               })),
             ],
@@ -74,3 +74,4 @@ export default function Breadcrumb({ items, light = false }: BreadcrumbProps) {
     </nav>
   )
 }
+

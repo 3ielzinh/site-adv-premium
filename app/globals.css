@@ -114,7 +114,7 @@
     padding-block: clamp(2.5rem, 5vw, 5rem);
   }
 
-  /* Botão primário — vinho */
+  /* Bot�o prim�rio � vinho */
   .btn-primary {
     @apply inline-flex items-center gap-2 px-8 py-3.5 
            bg-vinho text-offwhite font-body font-medium text-sm tracking-wider uppercase
@@ -129,7 +129,7 @@
     @apply hover:text-offwhite hover:border-offwhite;
   }
 
-  /* Botão secundário — outline dourado */
+  /* Bot�o secund�rio � outline dourado */
   .btn-secondary {
     @apply inline-flex items-center gap-2 px-8 py-3.5
            bg-transparent text-dourado font-body font-medium text-sm tracking-wider uppercase
@@ -149,23 +149,23 @@
     @apply block h-px w-8 bg-dourado;
   }
 
-  /* Label de seção */
+  /* Label de se��o */
   .section-label {
     @apply font-body text-xs tracking-[0.2em] uppercase text-dourado font-medium;
   }
 
-  /* Heading de seção */
+  /* Heading de se��o */
   .section-heading {
     @apply font-heading text-display-md text-grafite dark:text-offwhite;
   }
 
-  /* Card padrão */
+  /* Card padr�o */
   .card-base {
     @apply bg-white dark:bg-grafite-light border border-[var(--border-color)]
            transition-all duration-300;
   }
 
-  /* Foco acessível */
+  /* Foco acess�vel */
   .focus-ring {
     @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-vinho focus-visible:ring-offset-2;
   }
@@ -202,7 +202,7 @@
     text-orientation: mixed;
   }
 
-  /* Animações de entrada */
+  /* Anima��es de entrada */
   .animate-delay-100 { animation-delay: 100ms; }
   .animate-delay-200 { animation-delay: 200ms; }
   .animate-delay-300 { animation-delay: 300ms; }
